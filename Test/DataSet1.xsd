@@ -5,7 +5,7 @@
       <DataSource DefaultConnectionIndex="1" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
         <Connections>
           <Connection ConnectionStringObject="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\PrintedID.mdf;Integrated Security=True" IsAppSettingsProperty="false" Modifier="Public" Name="PrintedID.mdf" ParameterPrefix="@" Provider="System.Data.SqlClient" />
-          <Connection ConnectionStringObject="Data Source=10.1.1.164;Initial Catalog=LIVE8;User ID=sa;Password=s@password2024;Encrypt=False" IsAppSettingsProperty="false" Modifier="Assembly" Name="olpmcbak.LIVE8.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
+          <Connection ConnectionStringObject="Data Source=192.168.1.1;Initial Catalog=LiveDB;User ID=sa;Password=password;Encrypt=False" IsAppSettingsProperty="false" Modifier="Assembly" Name="bakup.LiveDB.dbo" ParameterPrefix="@" Provider="System.Data.SqlClient" />
         </Connections>
         <Tables>
           <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="PrintedIDTableAdapter" GeneratorDataComponentClassName="PrintedIDTableAdapter" Name="PrintedID" UserDataComponentName="PrintedIDTableAdapter">
