@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompanionIDLiao", "Test\CompanionIDLiao.csproj", "{05B9CED3-A869-4D53-A68D-0EF11A16EC79}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Companion ID", "Companion ID\Companion ID.vdproj", "{52670042-C2AD-8AB7-4063-F7ABA9262D71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05B9CED3-A869-4D53-A68D-0EF11A16EC79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05B9CED3-A869-4D53-A68D-0EF11A16EC79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05B9CED3-A869-4D53-A68D-0EF11A16EC79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05B9CED3-A869-4D53-A68D-0EF11A16EC79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52670042-C2AD-8AB7-4063-F7ABA9262D71}.Debug|Any CPU.ActiveCfg = Debug
+		{52670042-C2AD-8AB7-4063-F7ABA9262D71}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14570BC5-C48C-4B43-B2F3-F74131C573EF}
+	EndGlobalSection
+EndGlobal
