@@ -17,9 +17,9 @@ namespace CompanionIDLiao
     internal class PrintedIDProgram
     {
         //Connection String that sets the File Name as PrintedDB and sets the Mode as Read, Write, or Create.
-        //private static String conStr = @"Data Source = file:PrintedDB.db;Mode = ReadWriteCreate";
-        private static String conStr = "Data Source=10.1.1.189;Initial Catalog=LIVE8;User ID=sa;Password=#Fl00d(0ntr0L;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False";
-        //private static String conStr = ConfigurationManager.ConnectionStrings["LIVE8"].ConnectionString;
+        //I put in a filler Data Source, Catalog, and Password.
+        private static String conStr = "Data Source=192.168.1.1;Initial Catalog=LiveDB;User ID=sa;Password=password;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False";
+        //private static String conStr = ConfigurationManager.ConnectionStrings["LiveDB"].ConnectionString;
 
         //Creates Table and consequently the DB File.
         public void Create() {
